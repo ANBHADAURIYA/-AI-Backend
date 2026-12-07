@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+
+# Django
+*.sqlite3
+media/
+staticfiles/
+
+# FAISS index (large binary; regenerate from source docs)
+faiss_store/
+
+# Environment variables — NEVER commit this
+.env
+.env.example
+
+# Sentence-transformers model cache
+.cache/
